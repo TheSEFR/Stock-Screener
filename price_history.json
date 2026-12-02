@@ -1895,6 +1895,480 @@
         "fiscal_year_start": "01/26",
         "fiscal_year_start_price": 15.930000305175781
       }
+    },
+    "2026-12": {
+      "AAPL": {
+        "price": 351.19,
+        "target": 347.35843,
+        "category": "Principales",
+        "fiscal_year_end": "09/27",
+        "fiscal_year_start": "09/26",
+        "fiscal_year_start_price": 338.14306640625
+      },
+      "MSFT": {
+        "price": 475.46,
+        "target": 636.17645,
+        "category": "Principales",
+        "fiscal_year_end": "06/27",
+        "fiscal_year_start": "07/26",
+        "fiscal_year_start_price": 382.81842041015625
+      },
+      "GOOGL": {
+        "price": 299.975,
+        "target": 394.33185,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 314.53814697265625
+      },
+      "AMZN": {
+        "price": 262.48,
+        "target": 326.34033,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 226.5
+      },
+      "NVDA": {
+        "price": 156.67,
+        "target": 239.10759,
+        "category": "Principales",
+        "fiscal_year_end": "01/27",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 186.03468322753906
+      },
+      "META": {
+        "price": 647.97,
+        "target": 844.2607,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 648.7399291992188
+      },
+      "TSLA": {
+        "price": 424.46,
+        "target": 421.97684,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 438.07000732421875
+      },
+      "AVGO": {
+        "price": 341.86,
+        "target": 522.2168,
+        "category": "Principales",
+        "fiscal_year_end": "11/26",
+        "fiscal_year_start": "11/25",
+        "fiscal_year_start_price": 359.87420654296875
+      },
+      "ORCL": {
+        "price": 109.23,
+        "target": 236.184,
+        "category": "Principales",
+        "fiscal_year_end": "05/27",
+        "fiscal_year_start": "06/26",
+        "fiscal_year_start_price": 246.37844848632812
+      },
+      "ADBE": {
+        "price": 223.14,
+        "target": 266.9097,
+        "category": "Principales",
+        "fiscal_year_end": "11/26",
+        "fiscal_year_start": "11/25",
+        "fiscal_year_start_price": 322.8500061035156
+      },
+      "CRM": {
+        "price": 194.49,
+        "target": 281.23453,
+        "category": "Principales",
+        "fiscal_year_end": "01/27",
+        "fiscal_year_start": "02/26",
+        "fiscal_year_start_price": 209.3743896484375
+      },
+      "AMD": {
+        "price": 463.7,
+        "target": 646.82446,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "12/25",
+        "fiscal_year_start_price": 215.61000061035156
+      },
+      "INTC": {
+        "price": 62.54,
+        "target": 89.2093,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "12/25",
+        "fiscal_year_start_price": 36.68000030517578
+      },
+      "QCOM": {
+        "price": 170.67,
+        "target": 185.25,
+        "category": "Principales",
+        "fiscal_year_end": "09/27",
+        "fiscal_year_start": "09/26",
+        "fiscal_year_start_price": 187.47999572753906
+      },
+      "TXN": {
+        "price": 295.0,
+        "target": 339.65518,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 173.7353515625
+      },
+      "CSCO": {
+        "price": 101.68,
+        "target": 129.04167,
+        "category": "Principales",
+        "fiscal_year_end": "07/27",
+        "fiscal_year_start": "07/26",
+        "fiscal_year_start_price": 114.1275634765625
+      },
+      "IBM": {
+        "price": 246.54,
+        "target": 260.52042,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 283.71868896484375
+      },
+      "NOW": {
+        "price": 90.58,
+        "target": 154.88391,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 147.4499969482422
+      },
+      "INTU": {
+        "price": 273.72,
+        "target": 356.20844,
+        "category": "Principales",
+        "fiscal_year_end": "07/27",
+        "fiscal_year_start": "08/26",
+        "fiscal_year_start_price": 316.91180419921875
+      },
+      "UBER": {
+        "price": 65.96,
+        "target": 98.16174,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 82.86000061035156
+      },
+      "SHOP": {
+        "price": 140.88,
+        "target": 177.08205,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 157.1999969482422
+      },
+      "NFLX": {
+        "price": 61.02,
+        "target": 84.54884,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 90.98999786376953
+      },
+      "PYPL": {
+        "price": 59.64,
+        "target": 57.18143,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 57.63169860839844
+      },
+      "SNOW": {
+        "price": 299.72,
+        "target": 425.70233,
+        "category": "Principales",
+        "fiscal_year_end": "01/27",
+        "fiscal_year_start": "02/26",
+        "fiscal_year_start_price": 190.67999267578125
+      },
+      "PLTR": {
+        "price": 180.55,
+        "target": 223.06032,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 167.86000061035156
+      },
+      "ASML.AS": {
+        "price": 1216.2,
+        "target": 2076.2424,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 980.3113403320312
+      },
+      "SAP.DE": {
+        "price": 189.78,
+        "target": 243.54222,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 198.5796661376953
+      },
+      "SIE.DE": {
+        "price": 258.55,
+        "target": 311.4546,
+        "category": "Principales",
+        "fiscal_year_end": "09/27",
+        "fiscal_year_start": "10/26",
+        "fiscal_year_start_price": 271.8999938964844
+      },
+      "MC.PA": {
+        "price": 398.0,
+        "target": 486.65186,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 622.7262573242188
+      },
+      "NESN.SW": {
+        "price": 86.52,
+        "target": 89.21364,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 73.44121551513672
+      },
+      "NOVN.SW": {
+        "price": 127.32,
+        "target": 129.71526,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 105.29608917236328
+      },
+      "OR.PA": {
+        "price": 449.65,
+        "target": 448.25,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 357.67340087890625
+      },
+      "AIR.PA": {
+        "price": 190.42,
+        "target": 232.04167,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 200.00433349609375
+      },
+      "BABA": {
+        "price": 88.55,
+        "target": 157.63115,
+        "category": "Principales",
+        "fiscal_year_end": "03/27",
+        "fiscal_year_start": "04/26",
+        "fiscal_year_start_price": 122.60401153564453
+      },
+      "JD": {
+        "price": 26.065,
+        "target": 36.8064,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 28.513477325439453
+      },
+      "PDD": {
+        "price": 88.695,
+        "target": 113.81046,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 115.75
+      },
+      "BIDU": {
+        "price": 65.47,
+        "target": 117.3555,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 150.3000030517578
+      },
+      "TCEHY": {
+        "price": 44.66,
+        "target": 83.84696,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 79.62084197998047
+      },
+      "TSM": {
+        "price": 378.32,
+        "target": 590.09296,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 317.1165466308594
+      },
+      "SONY": {
+        "price": 27.12,
+        "target": 31.75,
+        "category": "Principales",
+        "fiscal_year_end": "03/27",
+        "fiscal_year_start": "04/26",
+        "fiscal_year_start_price": 21.1200008392334
+      },
+      "005930.KS": {
+        "price": 194900.0,
+        "target": 446694.44,
+        "category": "Principales",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 125910.5078125
+      },
+      "CLSK": {
+        "price": 5.39,
+        "target": 17.7,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "09/27",
+        "fiscal_year_start": "10/26",
+        "fiscal_year_start_price": 12.520000457763672
+      },
+      "ROOT": {
+        "price": 42.08,
+        "target": 54.6,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 70.9000015258789
+      },
+      "VRA": {
+        "price": 5.55,
+        "target": 7.0,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "01/27",
+        "fiscal_year_start": "02/26",
+        "fiscal_year_start_price": 2.5399999618530273
+      },
+      "CVU": {
+        "price": 4.68,
+        "target": null,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 4.010000228881836
+      },
+      "IDN": {
+        "price": 1.69,
+        "target": 4.66667,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 6.610000133514404
+      },
+      "PRTS": {
+        "price": 7.04,
+        "target": 11.0,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "01/27",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 5.5
+      },
+      "BARK": {
+        "price": 8.1,
+        "target": 17.0,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "03/27",
+        "fiscal_year_start": "04/26",
+        "fiscal_year_start_price": 10.479999542236328
+      },
+      "SPOK": {
+        "price": 10.47,
+        "target": null,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 11.61963939666748
+      },
+      "NPK": {
+        "price": 159.91,
+        "target": 170.0,
+        "category": "Pequena capitalizacion",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 106.22158813476562
+      },
+      "DJT": {
+        "price": 4.725,
+        "target": null,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 13.770000457763672
+      },
+      "LMT": {
+        "price": 599.25,
+        "target": 660.86365,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 485.35003662109375
+      },
+      "RTX": {
+        "price": 200.21,
+        "target": 227.875,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 184.54151916503906
+      },
+      "NOC": {
+        "price": 554.95,
+        "target": 638.24,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 576.0552978515625
+      },
+      "NUE": {
+        "price": 268.83,
+        "target": 304.5625,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 168.01136779785156
+      },
+      "XOM": {
+        "price": 162.11,
+        "target": 184.40909,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 119.48377227783203
+      },
+      "COIN": {
+        "price": 109.59,
+        "target": 187.74055,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 236.52999877929688
+      },
+      "JPM": {
+        "price": 324.11,
+        "target": 374.125,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 319.3298034667969
+      },
+      "GEO": {
+        "price": 32.05,
+        "target": 40.9375,
+        "category": "Cesta tematica (Trump trade)",
+        "fiscal_year_end": "12/26",
+        "fiscal_year_start": "01/26",
+        "fiscal_year_start_price": 15.930000305175781
+      }
     }
   },
   "yearly": {
